@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Synthetic UI fixtures for the .NET script runtime, run by
+       test_ui_regression_dotnet. Same widget trees, same goldens as the
+       Python fixtures in neoeter-python. -->
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Shared with the host: resolved from the default load context. -->
+    <ProjectReference Include="../../Neoeter.Scripting/Neoeter.Scripting.csproj" Private="false" />
+  </ItemGroup>
+
+</Project>
